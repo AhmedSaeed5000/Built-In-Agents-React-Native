@@ -1,7 +1,7 @@
-// ADDED: Copilot Runtime for the guide pages that show their own Built-in Agent (port 8472). Each page's agent code is
+// ADDED: Copilot Runtime for the guide pages that show their own Built-in Agent (port 8642). Each page's agent code is
 // in runtime/<page>/ (verbatim, with the file locations and imports marked); this server mounts one runtime per page at
 // /<page>/api/copilotkit, with the page's agent as `default` (the id the page's chat uses). Pages that show no agent
-// code use the quickstart's runtime (server.ts, 8471). Built like the quickstart's server.ts
+// code use the quickstart's runtime (server.ts, 8641). Built like the quickstart's server.ts
 // (createCopilotNodeListener, cors: true).
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { CopilotRuntime } from "@copilotkit/runtime/v2";
@@ -32,7 +32,7 @@ const listeners: [string, Listener][] = Object.entries(PAGES).map(([page, agent]
   return [`/${page}/`, createCopilotNodeListener({ runtime, basePath: `/${page}/api/copilotkit`, cors: true }) as Listener];
 });
 
-const port = Number(process.env.PORT ?? 8472);
+const port = Number(process.env.PORT ?? 8642);
 createServer((req, res) => {
   const hit = listeners.find(([prefix]) => (req.url ?? "").startsWith(prefix));
   if (hit) return hit[1](req, res);

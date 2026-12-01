@@ -90,13 +90,13 @@ export const PROJECT: ProjectConfig = {
   // The demo window: the device mirror (actions/android-mirror.ts), started by `npm run record` itself
   // (and by tools/probe-android.mts). Route `?page=<id>`; actions/android.actions.ts opens that page's
   // screen on the emulator (ANDROID_SERIAL, default emulator-5554) by deep link.
-  frontendUrl: process.env.FRONTEND_URL || 'http://localhost:8479',
+  frontendUrl: process.env.FRONTEND_URL || 'http://localhost:8649',
   // The quickstart's Copilot Runtime (MyCopilotApp/server.ts). Health: its /info route.
-  backendUrl: process.env.BACKEND_URL || 'http://localhost:8471',
+  backendUrl: process.env.BACKEND_URL || 'http://localhost:8641',
   backendHealthPath: '/api/copilotkit/info',
 
-  frontendStartCmd: 'npm run record starts the device mirror on :8479 itself; emulator + app: bash start-all.sh',
-  backendStartCmd: 'bash start-all.sh   (runtime: cd MyCopilotApp && PORT=8471 npx tsx server.ts)',
+  frontendStartCmd: 'npm run record starts the device mirror on :8649 itself; emulator + app: bash start-all.sh',
+  backendStartCmd: 'bash start-all.sh   (runtime: cd MyCopilotApp && PORT=8641 npx tsx server.ts)',
 
   demoSuffix: '',
 
