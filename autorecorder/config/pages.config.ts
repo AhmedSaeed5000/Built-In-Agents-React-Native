@@ -16,7 +16,7 @@ export const SKIP_RECORDING: Record<string, string> = {};
 export const PAGES = definePages([
   {
     id: 'quickstart', name: 'Quickstart', videoName: 'Quickstart',
-    docPath: 'quickstart', route: '?page=quickstart',
+    docPath: '', route: '?page=quickstart', // HARNESS: docPath is the section root (the sidebar's Quickstart entry)
     ideFile: 'MyCopilotApp/package.json', startLine: 1, endLine: 68,
     extraTabs: [
       { filePath: 'MyCopilotApp/index.js', startLine: 1, endLine: 8 },

@@ -24,12 +24,13 @@
    "kind": "quickstart",
    "group": null,
    "child": false,
-   "docPath": "quickstart",
+   "docPath": "",
    "reachable": "sidebar",
    "status": "✅",
    "findings": [],
    "notes": [
-    "Team status doc: row \"Quickstart\" (its link points to /react-native/agno), matched by title."
+    "Team status doc: row \"Quickstart\" (its link points to /react-native/agno), matched by title.",
+    "docPath is the section root: the sidebar's Quickstart entry points to /react-native/built-in-agent (same content as /quickstart)."
    ],
    "links": []
   },
