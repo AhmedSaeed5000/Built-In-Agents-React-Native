@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/built-in-agent. Page statuses come from the team's status document (Flow A2); each page is built verbatim in this harness, with no probing.
 
-Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2 (`BuiltInAgent`, `openai:gpt-6-luna`), `@ag-ui/client` 1.0.5, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `react-native-reanimated` 4.8.0, `@babel/core` 7.29.13 / `@babel/traverse` 7.29.14 (pinned; the app template declares `^7.25.2`) · Node 24.21.0, npm 11 · Android emulator (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-10.
+Stack: `@copilotkit/react-native` 1.92.0, `@copilotkit/runtime` 1.92.0 (`BuiltInAgent`, `openai:gpt-6-luna`), `@ag-ui/client` 1.0.5, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `react-native-reanimated` 4.8.0, `@babel/core` 7.29.13 / `@babel/traverse` 7.29.14 (pinned; the app template declares `^7.25.2`) · Node 24.21.0, npm 11 · Android emulator (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-10.
 
 ## Dev blockers
 
