@@ -5,7 +5,7 @@
  * and the demo window (actions/android-mirror.ts) shows it. Prompts, send labels and extra steps come from
  * tools/probe-prompts.json at take time.
  * Not registered (not ✅ in assignment.json, no clip): Pausing the Agent for Input and Headless Interrupts (❌),
- * WebMCP, Server Tools, MCP Servers, Advanced Configuration, Sub-agents and
+ * Server Tools, MCP Servers, Advanced Configuration, Sub-agents and
  * Programmatic Control (N/A: not in the team's status document).
  */
 import { definePages } from '../core/types';

@@ -2,6 +2,13 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-10
+
+- (root): LOW prose (+1 / -1)
+- shared-state/agent-readonly: LOW prose (+1 / -1)
+- human-in-the-loop/governed-actions: LOW prose (+1 / -1)
+- sidebar: added none; removed /react-native/built-in-agent/webmcp, /react-native/built-in-agent/inspector (both redirect to the section root)
+
 ## 2026-12-01
 
 - custom-look-and-feel/headless-ui: NEW new (+197 / -0)

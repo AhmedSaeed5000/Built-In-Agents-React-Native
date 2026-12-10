@@ -36,7 +36,6 @@
  },
  "use-interrupt": { "prompt": "Delete my account. Ask for my approval first.", "tap": "↑" },
  "headless-interrupts": { "prompt": "Say hello in one short sentence", "tap": "↑" },
- "webmcp": { "prompt": "Say hello in one short sentence", "tap": "↑" },
  "server-tools": { "prompt": "What is the weather in Paris?", "tap": "↑" },
  "mcp-servers": { "prompt": "What tools do you have? Answer in one sentence.", "tap": "↑" },
  "model-selection": { "prompt": "Which model are you? Answer in one sentence.", "tap": "↑" },

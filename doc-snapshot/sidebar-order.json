@@ -1,6 +1,6 @@
 {
  "root": "react-native/built-in-agent",
- "savedAt": "2026-12-01",
+ "savedAt": "2026-12-10",
  "pages": [
   {
    "url": "/react-native/built-in-agent",
@@ -135,13 +135,6 @@
    "group": [
     "Interactivity",
     "Human-in-the-loop"
-   ]
-  },
-  {
-   "url": "/react-native/built-in-agent/webmcp",
-   "name": "WebMCP",
-   "group": [
-    "Interactivity"
    ]
   },
   {
@@ -455,14 +448,6 @@
    "group": [
     "Backend",
     "Deployment"
-   ]
-  },
-  {
-   "url": "/react-native/built-in-agent/inspector",
-   "name": "Inspector",
-   "group": [
-    "Backend",
-    "Debugging"
    ]
   },
   {

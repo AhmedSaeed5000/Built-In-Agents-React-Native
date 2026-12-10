@@ -267,22 +267,6 @@
    "links": []
   },
   {
-   "id": "webmcp",
-   "label": "WebMCP",
-   "kind": "guide",
-   "group": "Interactivity",
-   "child": false,
-   "docPath": "webmcp",
-   "reachable": "sidebar",
-   "status": "N/A",
-   "findings": [],
-   "notes": [
-    "not in the team's status document: awaiting owner.",
-    "The page says WebMCP registration is a no-op on React Native (no document.modelContext)."
-   ],
-   "links": []
-  },
-  {
    "id": "server-tools",
    "label": "Server Tools",
    "kind": "guide",
@@ -377,20 +361,6 @@
     "Linked from Headless UI and Shared State."
    ],
    "links": []
-  },
-  {
-   "id": "inspector",
-   "label": "Inspector",
-   "kind": "guide",
-   "group": "Debugging",
-   "child": false,
-   "docPath": "inspector",
-   "reachable": "sidebar",
-   "status": "N/A",
-   "findings": [],
-   "notes": [],
-   "links": [],
-   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
   },
   {
    "id": "vs-code-extension",

@@ -1,12 +1,11 @@
 {
  "root": "react-native/built-in-agent",
- "savedAt": "2026-12-02",
+ "savedAt": "2026-12-10",
  "pages": {
   "/react-native/built-in-agent/frontend-tools": [],
   "/react-native/built-in-agent/build-with-agents": [],
   "/react-native/built-in-agent": [],
   "/react-native/built-in-agent/multi-agent/subagents": [],
-  "/react-native/built-in-agent/webmcp": [],
   "/react-native/built-in-agent/generative-ui": [],
   "/react-native/built-in-agent/custom-look-and-feel/markdown": [],
   "/react-native/built-in-agent/custom-look-and-feel/headless-ui": [],
@@ -28,7 +27,6 @@
   "/react-native/built-in-agent/generative-ui/tool-rendering": [],
   "/react-native/built-in-agent/advanced-configuration": [],
   "/react-native/built-in-agent/vs-code-extension": [],
-  "/react-native/built-in-agent/inspector": [],
   "/react-native/built-in-agent/programmatic-control": [],
   "/react-native/built-in-agent/runtime-server-adapter": [],
   "/react-native/built-in-agent/quickstart": []
